@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a1a;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.pond {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: url('./assets/pond-bg.png') center / cover no-repeat;
+  image-rendering: pixelated;
+}
+
+.goose {
+  position: absolute;
+  top: 47%;
+  left: 53%;
+  translate: -50% -50%;
+  z-index: 1;
+}
